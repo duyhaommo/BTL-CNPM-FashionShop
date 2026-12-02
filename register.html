@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký | FashionShop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <div class="card form-card">
+      <h1>Đăng ký tài khoản</h1>
+      <div id="message" class="message" hidden></div>
+      <form id="register-form" novalidate>
+        <label>Họ và tên * <input type="text" id="fullName"></label>
+        <label>Email * <input type="email" id="email"></label>
+        <label>Số điện thoại * <input type="tel" id="phone" placeholder="10 chữ số, vd: 0912345678"></label>
+        <label>Địa chỉ <input type="text" id="address"></label>
+        <label>Mật khẩu * <input type="password" id="password" placeholder="6 đến 32 ký tự"></label>
+        <label>Nhập lại mật khẩu * <input type="password" id="confirmPassword"></label>
+        <button type="submit" class="btn btn-block">Đăng ký</button>
+      </form>
+      <p class="muted">Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <!-- Thứ tự nạp: dữ liệu mẫu -> lưu trữ -> các module nghiệp vụ -> giao diện chung -> script của trang -->
+  <script src="js/data/sample-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/orders.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages/register.js"></script>
+</body>
+</html>

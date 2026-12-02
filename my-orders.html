@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đơn hàng của tôi | FashionShop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <h1>Đơn hàng của tôi</h1>
+    <div id="message" class="message" hidden></div>
+    <div id="order-list"></div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <!-- Thứ tự nạp: dữ liệu mẫu -> lưu trữ -> các module nghiệp vụ -> giao diện chung -> script của trang -->
+  <script src="js/data/sample-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/orders.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages/my-orders.js"></script>
+</body>
+</html>

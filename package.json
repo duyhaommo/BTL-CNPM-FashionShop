@@ -1,0 +1,12 @@
+{
+  "name": "fashion-shop",
+  "version": "1.0.0",
+  "description": "Web bán quần áo – Bài tập lớn Công nghệ phần mềm (HTML, CSS, JavaScript, lưu dữ liệu bằng localStorage)",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

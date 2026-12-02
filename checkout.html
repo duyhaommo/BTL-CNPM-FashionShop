@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt hàng | FashionShop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <h1>Thông tin đặt hàng</h1>
+    <div id="message" class="message" hidden></div>
+    <div id="checkout-content" class="checkout-layout">
+      <form id="checkout-form" class="card" novalidate>
+        <h2>Thông tin nhận hàng</h2>
+        <label>Họ tên người nhận * <input type="text" id="receiverName"></label>
+        <label>Số điện thoại * <input type="tel" id="phone"></label>
+        <label>Địa chỉ giao hàng * <textarea id="shippingAddress" rows="2"></textarea></label>
+        <label>Ghi chú <textarea id="note" rows="2" placeholder="vd: giao giờ hành chính"></textarea></label>
+        <p><b>Phương thức thanh toán:</b> Thanh toán khi nhận hàng (COD)</p>
+        <button type="submit" class="btn btn-block">Xác nhận đặt hàng</button>
+      </form>
+      <div class="card" id="order-summary"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <!-- Thứ tự nạp: dữ liệu mẫu -> lưu trữ -> các module nghiệp vụ -> giao diện chung -> script của trang -->
+  <script src="js/data/sample-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/orders.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages/checkout.js"></script>
+</body>
+</html>

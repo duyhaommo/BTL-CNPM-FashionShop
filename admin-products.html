@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý sản phẩm | FashionShop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <h1>Quản lý sản phẩm</h1>
+    <div id="message" class="message" hidden></div>
+
+    <form id="product-form" class="card admin-form" novalidate>
+      <h2 id="form-title">Thêm sản phẩm mới</h2>
+      <input type="hidden" id="productId">
+      <div class="grid-2">
+        <label>Tên sản phẩm * <input type="text" id="name"></label>
+        <label>Danh mục * <select id="categoryId"></select></label>
+        <label>Giá (VNĐ) * <input type="number" id="price" min="1" step="1000"></label>
+        <label>Tồn kho * <input type="number" id="stock" min="0" step="1"></label>
+      </div>
+      <div class="field">Size * <span id="size-boxes" class="size-boxes"></span></div>
+      <label>Link ảnh (để trống sẽ dùng ảnh minh họa) <input type="text" id="imageUrl"></label>
+      <label>Mô tả <textarea id="description" rows="2"></textarea></label>
+      <button type="submit" class="btn" id="btn-save">Thêm sản phẩm</button>
+      <button type="button" class="btn btn-light" id="btn-cancel" hidden>Hủy sửa</button>
+    </form>
+
+    <div class="card">
+      <h2>Danh sách sản phẩm (<span id="product-count">0</span>)</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>ID</th><th>Ảnh</th><th>Tên</th><th>Danh mục</th><th>Giá</th><th>Size</th><th>Tồn kho</th><th></th></tr></thead>
+          <tbody id="product-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <!-- Thứ tự nạp: dữ liệu mẫu -> lưu trữ -> các module nghiệp vụ -> giao diện chung -> script của trang -->
+  <script src="js/data/sample-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/orders.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages/admin-products.js"></script>
+</body>
+</html>
