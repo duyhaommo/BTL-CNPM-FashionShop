@@ -69,7 +69,7 @@ web/
 ├── js/                     Các module xử lý nghiệp vụ (không đụng tới giao diện)
 │   ├── data/sample-data.js Dữ liệu mẫu (18 sản phẩm, 4 danh mục, 2 tài khoản, 1 đơn hàng)
 │   ├── storage.js          Store: load/save localStorage, seedData, resetData
-│   ├── validation.js       Validation: kiểm tra mật khẩu, SĐT, email
+│   ├── validation.js       Validation: kiểm tra ô trống, mật khẩu, SĐT
 │   ├── auth.js             Auth: đăng ký, đăng nhập, đăng xuất, phân quyền
 │   ├── products.js         Products: sản phẩm, danh mục, tìm kiếm/lọc, tồn kho
 │   ├── cart.js             Cart: thêm/sửa/xóa giỏ, tính tổng tiền
@@ -85,7 +85,7 @@ web/
 
 | Key | Nội dung |
 |---|---|
-| `shop_users` | Người dùng: id, fullName, email, password, phone, address, role (`customer`/`admin`), createdAt |
+| `shop_users` | Người dùng: id, fullName, email, password, phone, address, role (`customer`/`admin`) |
 | `shop_categories` | Danh mục: id, name |
 | `shop_products` | Sản phẩm: id, categoryId, name, description, price, sizes (mảng), stock, imageUrl, isActive |
 | `shop_carts` | Giỏ hàng: id, userId, items [productId, name, size, quantity, unitPrice] |
@@ -109,7 +109,7 @@ Các file được nạp bằng thẻ `<script>` thường (không dùng ES modu
 npm install
 npm test
 ```
-Hiện có **50 test** trong 5 file, bao gồm UT01–UT06 của báo cáo:
+Hiện có **41 test** trong 5 file, bao gồm UT01–UT06 của báo cáo:
 
 | Mã | Nội dung | File |
 |---|---|---|
